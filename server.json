@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.YoraitoAI/yoraito-demo",
+  "title": "Yoraito Demo",
+  "description": "Read-only synthetic finance demo: close tasks, trial balance, reconciliation, flux and cap table.",
+  "repository": {
+    "url": "https://github.com/YoraitoAI/yoraito-demo-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://yoraito-demo-mcp.up.railway.app/mcp"
+    }
+  ]
+}

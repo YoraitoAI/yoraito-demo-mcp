@@ -22,8 +22,11 @@ All tools are annotated read-only. There is no catch-all tool and no way to chan
 
 ## Endpoint
 
-- MCP: `https://<railway-domain>/mcp` (streamable HTTP, no authentication)
-- Health: `https://<railway-domain>/health`
+- MCP: `https://yoraito-demo-production.up.railway.app/mcp` (streamable HTTP, no authentication)
+- Health: `https://yoraito-demo-production.up.railway.app/health`
+
+To try it, add that MCP address as a custom connector in Claude, ChatGPT (developer mode) or Gemini.
+The address is the one in `server.json`; change both together if the domain moves.
 
 No authentication is deliberate: the data is synthetic and public. Do not put real data here.
 
